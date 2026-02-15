@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-[#f5f2ee] text-slate-900 antialiased;
+  font-family: "Noto Sans KR", "Pretendard", system-ui, -apple-system, sans-serif;
+}
+
+.card {
+  @apply rounded-2xl bg-white shadow-sm border border-slate-200;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-xl px-4 py-2 font-medium transition;
+}
+
+.btn-primary {
+  @apply bg-[#0b6cf6] text-white hover:brightness-95;
+}
+
+.btn-ghost {
+  @apply bg-slate-100 text-slate-900;
+}
+
+.badge {
+  @apply rounded-full bg-slate-100 px-3 py-1 text-xs text-slate-700;
+}
